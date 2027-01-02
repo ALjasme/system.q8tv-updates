@@ -1,15 +1,15 @@
 {
   "home": {
-    "versionCode": 261124095,
-    "url": "https://github.com/ALjasme/system.q8tv-updates/releases/download/v261124095/system.q8tv-home.apk",
-    "sha256": "f5e9064348140fc5171bf64c35b3fc60f7bdb8af12309e6d364cf9d9fe51f733"
+    "versionCode": 270102190,
+    "url": "https://github.com/ALjasme/system.q8tv-updates/releases/download/v270102190/system.q8tv-home.apk",
+    "sha256": "ec66c0d6b47d87f30c5e4e75d2c100a8e5aa60dfa9a9ec3d00d2e7a4163c5c0d"
   },
   "screensaver": {
-    "versionCode": 261124095,
-    "url": "https://github.com/ALjasme/system.q8tv-updates/releases/download/v261124095/system.q8tv-screensaver.apk",
-    "sha256": "baf43e8f368df023f2f2fe7eca431b5ddc43ece887fac70ee2157a2cc4805c69"
+    "versionCode": 270102190,
+    "url": "https://github.com/ALjasme/system.q8tv-updates/releases/download/v270102190/system.q8tv-screensaver.apk",
+    "sha256": "83cb24fb8e9374c878dae79a8c250c3deb8f19445c8b8767b555b13e1513f062"
   },
-  "published": 1795496222,
-  "urgent": true,
+  "published": 1798894350,
+  "urgent": false,
   "hold": false
 }
